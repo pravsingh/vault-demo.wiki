@@ -1,10 +1,14 @@
-[https://github.com/pravsingh/vault-demo/blob/master/README.md](main documentation) lists out detailed steps to configure and launch minikube. This page lists out more steps from the context of client.
+[https://github.com/pravsingh/vault-demo/blob/master/README.md](main documentation) 
+lists out detailed steps to configure and launch minikube. This page lists out more steps from the context of client.
 
 # Installing required tools
- refer [https://kubernetes.io/docs/tasks/tools/install-minikube/](MiniKube Install guide) to instakk minikube, cubectrl & virtualbox.
+
+ refer [https://kubernetes.io/docs/tasks/tools/install-minikube/](MiniKube Install guide) to install minikube, cubectrl & virtualbox.
 
 # start minikube and fetch IP
+
 minikube start
+
 minikube status
 
 note down the IP from above command or fetch using `minikube ip`.
@@ -25,6 +29,7 @@ echo "mysimple-vault-root-token-secret" > ~/.vault-token
 ```
 
 make sure you have vault installed on your client machine.
+
 If not, install using:
 ```bash
 brew install vault
