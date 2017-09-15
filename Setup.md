@@ -1,3 +1,5 @@
+[https://github.com/pravsingh/vault-demo/blob/master/README.md](main documentation) lists out detailed steps to configure and launch minikube. This page lists out more steps from the context of client.
+
 # Installing required tools
  refer [https://kubernetes.io/docs/tasks/tools/install-minikube/](MiniKube Install guide) to instakk minikube, cubectrl & virtualbox.
 
