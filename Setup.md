@@ -1,0 +1,36 @@
+# Installing required tools
+ refer [https://kubernetes.io/docs/tasks/tools/install-minikube/](MiniKube Install guide) to instakk minikube, cubectrl & virtualbox.
+
+# start minikube and fetch IP
+minikube start
+minikube status
+
+note down the IP from above command or fetch using `minikube ip`.
+
+# start the cluster
+./startServices.sh
+
+# verify the minikube pods
+Kubectl get po
+
+# setup the client machine to configure vault running inside minikube.
+
+run below commands:
+```bash
+export VAULT_ADDR=http://`minikube ip`:30200
+export VAULT_TOKEN=mysimple-vault-root-token-secret
+echo "mysimple-vault-root-token-secret" > ~/.vault-token 
+```
+
+make sure you have vault installed on your client machine.
+If not, install using:
+```bash
+brew install vault
+```
+
+Now its time to configure the vault:
+```bash
+vault mount transit
+vault write -f transit/keys/mykey
+vault read transit/keys/mykey
+```
