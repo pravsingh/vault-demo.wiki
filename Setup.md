@@ -7,15 +7,16 @@ lists out detailed steps to configure and launch minikube. This page lists out m
 
 # start minikube and fetch IP
 
+in case you want to recreate minikube cluster, run below before running minikube start:
+
+minikube delete
+
 minikube start
 
 minikube status
 
 note down the IP from above command or fetch using `minikube ip`.
 
-in case you want to recreate minikube cluster, run below before running above commands:
-
-minikube delete
 
 
 # start the cluster
