@@ -13,6 +13,11 @@ minikube status
 
 note down the IP from above command or fetch using `minikube ip`.
 
+in case you want to recreate minikube cluster, run below before running above commands:
+
+minikube delete
+
+
 # start the cluster
 ./startServices.sh
 
