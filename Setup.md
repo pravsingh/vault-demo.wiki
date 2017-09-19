@@ -15,7 +15,7 @@ minikube start
 
 minikube status
 
-note down the IP from above command or fetch using `minikube ip`.
+minikube ip
 
 
 
